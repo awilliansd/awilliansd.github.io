@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Links | Alessandro Dias</title>
+  <meta name="description" content="Coleção de links úteis organizados por categoria.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="links.css?v=2">
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-inner">
+      <a class="logo" href="index.html" aria-label="Voltar para a página inicial">&lt;aw/&gt;</a>
+      <h1 class="page-title">Links</h1>
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M21 21l-4.35-4.35M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg>
+        <input id="search" type="search" placeholder="Filtrar links…" autocomplete="off" spellcheck="false">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </div>
+      <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema" title="Alternar tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="board-wrap">
+    <p id="searchStatus" class="search-status" role="status"></p>
+    <div id="board" class="board"></div>
+    <p id="empty" class="empty" hidden>Nenhum link encontrado para essa busca.</p>
+  </main>
+
+  <footer class="page-footer">
+    <p>
+      <span id="totalSummary"></span> ·
+      Baseado em <a href="https://start.me/p/L1rEYQ/osint4all" target="_blank" rel="noopener noreferrer">OSINT4ALL (start.me)</a>
+    </p>
+  </footer>
+
+  <script src="links-data.js?v=2"></script>
+  <script src="links.js?v=2"></script>
+</body>
+</html>
